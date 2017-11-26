@@ -1,1 +1,2 @@
 * La aplicación crea un cliente de Facebook en línea de comando en Java con Facebook4J para realizar 4 funciones: Obtener el newsfeed, el wall y poder guardar la salida de un archivo, que en este caso es, la publicación de un estado.
+Utilizando la librería Facebook4J para poder realizar la conexión con el API de Facebook y Apache Log4j 2 creando logs de los eventos de la aplicación.
