@@ -1,9 +1,10 @@
 # Diagrama de Flujo
 
 
+
 ## Clases
 
- Main (Clase principal)
+Main (Clase principal)
 Menú para llevar a cabo la interacción con el usuario
 
 Util
@@ -11,6 +12,7 @@ Conexión del programa con el API de Facebook.
 
 
 * Métodos
+
 Clase Main
 void main(String[] args) Método para la interacción con el usuario.
 
