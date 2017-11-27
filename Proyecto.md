@@ -1,7 +1,3 @@
-# Diagrama de Flujo
-
-
-
 ## Clases
 
 Main (Clase principal)
